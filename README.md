@@ -23,16 +23,15 @@
 > dotnet add package lolcat
 ```
 
+Version 2 needs .NET 11. On .NET 10, use version 1.2.2.
+
 ## 🏗 Build️
 
-`global.json` asks for the .NET 10 SDK, `10.0.400` or later.
+`global.json` asks for the .NET 11 SDK, `11.0.100` or later.
 
 ```bash
 > dotnet --list-sdks
-10.0.4xx [/usr/share/dotnet/sdk]
-
-> git --version
-git version 2.53.0
+11.0.1xx [/usr/share/dotnet/sdk]
 
 > git clone https://github.com/si618/lolcat.git
 Cloning into 'lolcat'...
@@ -54,7 +53,7 @@ Tests run on xUnit v3 and Microsoft.Testing.Platform.
 [Benchmark charts](https://si618.github.io/lolcat/dev/bench)
 
 ```bash
-> dotnet run --project ./tests/Lolcat.Benchmarks -c release -f net10.0
+> dotnet run --project ./tests/Lolcat.Benchmarks -c release
 ```
 
 ## 🚀 Publish
@@ -66,6 +65,6 @@ Run the [publish](https://github.com/si618/lolcat/actions/workflows/publish.yml)
 Code for [static](https://github.com/si618/lolcat/blob/main/src/Lolcat.Demo/Program.cs) and [animated](https://github.com/si618/lolcat/blob/main/src/Lolcat.Demo.Animated/Program.cs) demos
 
 ```bash
-> dotnet run --project ./src/Lolcat.Demo -f net10.0
-> dotnet run --project ./src/Lolcat.Demo.Animated -f net10.0
+> dotnet run --project ./src/Lolcat.Demo
+> dotnet run --project ./src/Lolcat.Demo.Animated
 ```
