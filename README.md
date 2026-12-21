@@ -25,7 +25,7 @@
 
 ## 🏗 Build️
 
-`global.json` asks for the .NET 11 SDK, `11.0.101` or later. The projects still target .NET 10, so running the tests, benchmarks, and demos also needs the .NET 10 runtime.
+`global.json` asks for the .NET 11 SDK, `11.0.101` or later.
 
 ```bash
 > dotnet --list-sdks
