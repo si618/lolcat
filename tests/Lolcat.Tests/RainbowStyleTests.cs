@@ -1,6 +1,6 @@
 namespace Lolcat.Tests;
 
-public class RainbowStyleTests : TestBase
+public sealed class RainbowStyleTests : TestBase
 {
     [Theory]
     [InlineData(1.001, "Greater than max '1'")]

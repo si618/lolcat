@@ -1,6 +1,6 @@
 namespace Lolcat.Tests;
 
-public class AnimationTests : TestBase
+public sealed class AnimationTests : TestBase
 {
     [Fact]
     public async Task AnimateAsync_DurationElapses_StopsAfterFrameThatReachesDuration()

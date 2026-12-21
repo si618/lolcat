@@ -24,6 +24,8 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Packaging hygiene">
+    <!-- Nothing packs by default: only src/Lolcat sets this to true. Directory.Build.targets reads it. -->
+    <IsPackable>false</IsPackable>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <!-- The doc file feeds IDE tooltips. CS1591 is exempt, so undocumented members don't fail the build. -->
@@ -35,6 +37,9 @@
 
   <ItemGroup Label="Analyzers">
     <PackageReference Include="Meziantou.Analyzer" PrivateAssets="all" />
+    <!-- Fails the build on every symbol BannedSymbols.txt lists. -->
+    <PackageReference Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" PrivateAssets="all" />
+    <AdditionalFiles Include="$(MSBuildThisFileDirectory)BannedSymbols.txt" />
   </ItemGroup>
 
   <ItemGroup Label="Versioning">

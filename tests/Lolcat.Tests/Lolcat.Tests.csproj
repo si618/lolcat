@@ -1,7 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <IsPackable>false</IsPackable>
     <IsPublishable>false</IsPublishable>
     <!-- Required: xunit.v3 test projects build to an executable under Microsoft.Testing.Platform. -->
     <OutputType>Exe</OutputType>

@@ -48,6 +48,11 @@ dotnet_diagnostic.IDE0032.severity = warning
 # `_ =` on every discarded result, including each Assert.Throws in a test project. Keep it silent.
 dotnet_diagnostic.IDE0058.severity = silent
 
+# The bulk severity also raises IDE0072 (populate switch), which asks for a discard arm even where the
+# compiler already checks a switch expression for exhaustiveness (CS8509). The arm would hide a case
+# added later.
+dotnet_diagnostic.IDE0072.severity = silent
+
 # The one globalization rule AnalysisLevel=latest-recommended leaves silent: string.Equals
 # without a StringComparison. CA1304/1305/1309/1310/1311 already warn (opinions/globalization.md).
 dotnet_diagnostic.CA1307.severity = warning
@@ -57,9 +62,13 @@ dotnet_diagnostic.CA1307.severity = warning
 # bulk dotnet_analyzer_diagnostic.severity above (opinions/datetime.md).
 dotnet_diagnostic.MA0167.severity = warning
 
-# MA0038 (make method static) is deprecated in favour of CA1822, and it reports every C# 14
-# extension-block member, which can't be static.
+# MA0038 (make method static) and MA0041 (make property static) are deprecated in favour of CA1822,
+# and they report C# 14 extension-block members, which can't be static.
 dotnet_diagnostic.MA0038.severity = none
+dotnet_diagnostic.MA0041.severity = none
+
+# Seal public classes too. CA1852 and MA0053 already report an unsealed non-public one.
+MA0053.public_class_should_be_sealed = true
 
 # --- Nullability and correctness ---
 dotnet_style_require_accessibility_modifiers = always:warning
@@ -125,3 +134,7 @@ resharper_place_expr_method_on_single_line = true
 resharper_remove_blank_lines_near_braces_in_declarations = false
 resharper_wrap_array_initializer_style = chop_if_long
 resharper_wrap_object_and_collection_initializer_style = wrap_if_long
+
+# BenchmarkDotNet derives from each benchmark class, so it can't be sealed.
+[tests/Lolcat.Benchmarks/*Benchmarks.cs]
+MA0053.public_class_should_be_sealed = false
