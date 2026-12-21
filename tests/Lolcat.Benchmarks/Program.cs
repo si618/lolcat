@@ -1,6 +1,6 @@
 try
 {
-    BenchmarkRunner.Run<MarkupBenchmarks>();
+    await BenchmarkRunner.RunAsync<MarkupBenchmarks>().ConfigureAwait(false);
 
     Report.Cleanup();
 
