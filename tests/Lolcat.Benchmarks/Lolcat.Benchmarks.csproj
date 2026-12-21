@@ -3,7 +3,6 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <ApplicationIcon>..\..\assets\Rainbow.ico</ApplicationIcon>
-    <IsPackable>false</IsPackable>
     <IsPublishable>false</IsPublishable>
     <!-- CA1707 (no underscores in member names) would rename the benchmarks, and the method
          name is the series key in the gh-pages benchmark history. -->

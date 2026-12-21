@@ -1,6 +1,6 @@
 namespace Lolcat.Tests;
 
-public class RainbowTests : TestBase
+public sealed class RainbowTests : TestBase
 {
     [Fact]
     public void Ctor_NoStyle_UsesDefaultStyle()

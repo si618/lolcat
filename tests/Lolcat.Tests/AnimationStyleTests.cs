@@ -1,6 +1,6 @@
 namespace Lolcat.Tests;
 
-public class AnimationStyleTests : TestBase
+public sealed class AnimationStyleTests : TestBase
 {
     [Theory]
     [InlineData(0)]

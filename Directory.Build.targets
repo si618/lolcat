@@ -1,0 +1,19 @@
+<!-- MSBuild imports this after each project file, so it can read IsPackable. -->
+<Project>
+
+  <!-- ConfigureAwait(false) belongs in the library, not in the demos, tests, and benchmarks. -->
+  <PropertyGroup Label="MA0004 in application code" Condition="'$(IsPackable)' != 'true'">
+    <NoWarn>$(NoWarn);MA0004</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Library compatibility" Condition="'$(IsPackable)' == 'true'">
+    <EnablePackageValidation>true</EnablePackageValidation>
+  </PropertyGroup>
+
+  <!-- Fails the build until PublicAPI.Shipped.txt or PublicAPI.Unshipped.txt lists each public symbol.
+       After a release, move the entries from Unshipped to Shipped. -->
+  <ItemGroup Label="Library compatibility" Condition="'$(IsPackable)' == 'true'">
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>

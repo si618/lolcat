@@ -1,0 +1,4 @@
+// Using a symbol listed here fails the build with RS0030, which shows the text after the semicolon.
+// CA1309 reports these two only in Equals and Compare, not in StartsWith, EndsWith, IndexOf, or Contains.
+F:System.StringComparison.InvariantCulture;Compare with Ordinal for text a machine reads, or CurrentCulture for text a person reads
+F:System.StringComparison.InvariantCultureIgnoreCase;Compare with OrdinalIgnoreCase for text a machine reads, or CurrentCultureIgnoreCase for text a person reads

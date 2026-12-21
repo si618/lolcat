@@ -1,0 +1,73 @@
+#nullable enable
+Lolcat.Animation
+Lolcat.Animation.Animate(string! text) -> void
+Lolcat.Animation.AnimateAsync(string! text, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Lolcat.Animation.Animation(Lolcat.Rainbow? rainbow = null, Lolcat.AnimationStyle? style = null) -> void
+Lolcat.Animation.Rainbow.get -> Lolcat.Rainbow!
+Lolcat.AnimationStyle
+Lolcat.AnimationStyle.<Clone>$() -> Lolcat.AnimationStyle!
+Lolcat.AnimationStyle.AnimationStyle(System.TimeSpan? Duration = null, int Speed = 20, bool ClearConsole = true, bool PadToWindowSize = true, bool StopOnResize = false) -> void
+Lolcat.AnimationStyle.ClearConsole.get -> bool
+Lolcat.AnimationStyle.Deconstruct(out System.TimeSpan? Duration, out int Speed, out bool ClearConsole, out bool PadToWindowSize, out bool StopOnResize) -> void
+Lolcat.AnimationStyle.Duration.get -> System.TimeSpan?
+Lolcat.AnimationStyle.Equals(Lolcat.AnimationStyle? other) -> bool
+Lolcat.AnimationStyle.PadToWindowSize.get -> bool
+Lolcat.AnimationStyle.Speed.get -> int
+Lolcat.AnimationStyle.StopOnResize.get -> bool
+Lolcat.EscapeSequence
+Lolcat.EscapeSequence.Ansi = 0 -> Lolcat.EscapeSequence
+Lolcat.EscapeSequence.Spectre = 1 -> Lolcat.EscapeSequence
+Lolcat.IConsole
+Lolcat.IConsole.Clear() -> void
+Lolcat.IConsole.Format.get -> string!
+Lolcat.IConsole.Format.init -> void
+Lolcat.IConsole.GetCursorTop() -> int
+Lolcat.IConsole.GetCursorVisibility() -> bool
+Lolcat.IConsole.GetWindowHeight() -> int
+Lolcat.IConsole.GetWindowWidth() -> int
+Lolcat.IConsole.MoveCursorToStartOfLine() -> void
+Lolcat.IConsole.MoveCursorToTopLeft(int top) -> void
+Lolcat.IConsole.SetBufferSizeToCurrentWindow() -> void
+Lolcat.IConsole.SetCursorVisibility(bool visible) -> void
+Lolcat.IConsole.Write(string! text) -> void
+Lolcat.IConsole.WriteLine(string! text) -> void
+Lolcat.Rainbow
+Lolcat.Rainbow.Animate(string! text, Lolcat.AnimationStyle? style = null) -> void
+Lolcat.Rainbow.Console.get -> Lolcat.IConsole!
+Lolcat.Rainbow.Markup(string! text) -> string!
+Lolcat.Rainbow.Markup(string! text, double seed) -> string!
+Lolcat.Rainbow.MarkupLine(string! text) -> string!
+Lolcat.Rainbow.Rainbow(Lolcat.RainbowStyle? rainbowStyle = null) -> void
+Lolcat.Rainbow.RainbowStyle.get -> Lolcat.RainbowStyle!
+Lolcat.Rainbow.WriteLineWithMarkup(string! text) -> void
+Lolcat.Rainbow.WriteLineWithMarkup(string! text, double seed) -> void
+Lolcat.Rainbow.WriteWithMarkup(string! text) -> void
+Lolcat.Rainbow.WriteWithMarkup(string! text, double seed) -> void
+Lolcat.RainbowExtensions
+Lolcat.RainbowExtensions.extension(Lolcat.Rainbow!)
+Lolcat.RainbowExtensions.extension(Lolcat.Rainbow!).Animate(string! text, Lolcat.AnimationStyle? style = null) -> void
+Lolcat.RainbowStyle
+Lolcat.RainbowStyle.<Clone>$() -> Lolcat.RainbowStyle!
+Lolcat.RainbowStyle.Deconstruct(out Lolcat.EscapeSequence EscapeSequence, out double Spread, out double Frequency, out double Seed) -> void
+Lolcat.RainbowStyle.Equals(Lolcat.RainbowStyle? other) -> bool
+Lolcat.RainbowStyle.EscapeSequence.get -> Lolcat.EscapeSequence
+Lolcat.RainbowStyle.EscapeSequence.init -> void
+Lolcat.RainbowStyle.Frequency.get -> double
+Lolcat.RainbowStyle.Frequency.init -> void
+Lolcat.RainbowStyle.RainbowStyle(Lolcat.EscapeSequence EscapeSequence = Lolcat.EscapeSequence.Ansi, double Spread = 3, double Frequency = 0.1, double Seed = 0) -> void
+Lolcat.RainbowStyle.Seed.get -> double
+Lolcat.RainbowStyle.Seed.init -> void
+Lolcat.RainbowStyle.Spread.get -> double
+Lolcat.RainbowStyle.Spread.init -> void
+override Lolcat.AnimationStyle.Equals(object? obj) -> bool
+override Lolcat.AnimationStyle.GetHashCode() -> int
+override Lolcat.AnimationStyle.ToString() -> string!
+override Lolcat.RainbowStyle.Equals(object? obj) -> bool
+override Lolcat.RainbowStyle.GetHashCode() -> int
+override Lolcat.RainbowStyle.ToString() -> string!
+static Lolcat.AnimationStyle.operator !=(Lolcat.AnimationStyle? left, Lolcat.AnimationStyle? right) -> bool
+static Lolcat.AnimationStyle.operator ==(Lolcat.AnimationStyle? left, Lolcat.AnimationStyle? right) -> bool
+static Lolcat.Rainbow.WithStyle(Lolcat.RainbowStyle! rainbowStyle) -> Lolcat.Rainbow!
+static Lolcat.RainbowExtensions.Animate(this Lolcat.Rainbow! rainbow, string! text, Lolcat.AnimationStyle? style = null) -> void
+static Lolcat.RainbowStyle.operator !=(Lolcat.RainbowStyle? left, Lolcat.RainbowStyle? right) -> bool
+static Lolcat.RainbowStyle.operator ==(Lolcat.RainbowStyle? left, Lolcat.RainbowStyle? right) -> bool

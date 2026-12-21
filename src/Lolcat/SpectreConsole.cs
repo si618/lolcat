@@ -10,7 +10,8 @@ internal sealed class SpectreConsole : IConsole
 
     public int GetCursorTop() => Console.CursorTop;
 
-    public bool GetCursorVisibility() => OperatingSystem.IsWindows() && Console.CursorVisible;
+    // Only Windows can read this. Elsewhere, assume the cursor shows, or it stays hidden after an animation.
+    public bool GetCursorVisibility() => !OperatingSystem.IsWindows() || Console.CursorVisible;
 
     public int GetWindowHeight() => Console.WindowHeight;
 

@@ -15,7 +15,8 @@ internal sealed class SystemConsole : IConsole
 
     public int GetWindowWidth() => Console.WindowWidth;
 
-    public bool GetCursorVisibility() => OperatingSystem.IsWindows() && Console.CursorVisible;
+    // Only Windows can read this. Elsewhere, assume the cursor shows, or it stays hidden after an animation.
+    public bool GetCursorVisibility() => !OperatingSystem.IsWindows() || Console.CursorVisible;
 
     public void MoveCursorToTopLeft(int top)
     {
