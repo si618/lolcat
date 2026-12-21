@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1794327109567,
+  "lastUpdate": 1797896892912,
   "repoUrl": "https://github.com/si618/lolcat",
   "entries": {
     "Benchmarks": [
@@ -13416,6 +13416,66 @@ window.BENCHMARK_DATA = {
             "value": 732096.6452674279,
             "unit": "ns",
             "range": "± 34147.46495985695"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "sshnug.si+github@gmail.com",
+            "name": "Simon McKenna",
+            "username": "si618"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "cd9d4db90e2c46cbf18038abc267e7efae0e04c4",
+          "message": "Move lolcat to .NET 11 (#196)\n\nBefore: lolcat built with the .NET 10 SDK, targeted `net10.0`, and its README gave build steps for .NET 10.\n\nAfter: lolcat builds with the .NET 11 SDK and targets `net11.0`, the README matches, and the next release is 2.0.\n\n**Breaking change for package users:** 2.0 needs .NET 11, and doesn't install in .NET 10 apps.\n\n- **Projects:** `TargetFramework` moves from `net10.0` to `net11.0`, and `global.json` asks for SDK `11.0.100` or later.\n- **Version:** `version.json` moves from 1.2 to 2.0, and the assembly version follows the major version only.\n- **Benchmarks:** they run on .NET 11 with BenchmarkDotNet `0.16.0-preview.2`, because `0.15.8` can't run on it.\n- **Package validation:** the baseline moves from 1.1.134 to 1.2.2, the last release. A suppression allows the dropped `net10.0` target. It also turns off the public API comparison until 2.0 is published and becomes the baseline, because 1.2.2 has no `net11.0` assembly to compare with.\n- **Packages:** `Microsoft.Extensions.TimeProvider.Testing` moves from `10.11.0` to `11.1.0`, `Meziantou.Analyzer` from `3.0.322` to `3.0.359`, and `xunit.v3` from `4.0.3` to `4.0.4`.\n- **README:** the installation section says which .NET each version needs, the build section asks for the .NET 11 SDK, the `git --version` check is gone, and the benchmark and demo commands drop `-f net10.0`, because each project has one target framework.\n\nReplaces #192, #193, #194, and #195.",
+          "timestamp": "2026-12-21T23:44:19Z",
+          "tree_id": "5da8fd2ccf336bb83f1d6e177fb6555e4577659a",
+          "url": "https://github.com/si618/lolcat/commit/cd9d4db90e2c46cbf18038abc267e7efae0e04c4"
+        },
+        "date": 1797896892487,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "MarkupAsAnsi_Small",
+            "value": 5498.960624694824,
+            "unit": "ns",
+            "range": "± 74.09309220122019"
+          },
+          {
+            "name": "MarkupAsAnsi_Medium",
+            "value": 47874.13044265221,
+            "unit": "ns",
+            "range": "± 1391.615477251731"
+          },
+          {
+            "name": "MarkupAsAnsi_Large",
+            "value": 638285.8239257813,
+            "unit": "ns",
+            "range": "± 18771.06531681484"
+          },
+          {
+            "name": "MarkupAsSpectre_Small",
+            "value": 6186.643268330892,
+            "unit": "ns",
+            "range": "± 37.261039738260976"
+          },
+          {
+            "name": "MarkupAsSpectre_Medium",
+            "value": 54286.3190612793,
+            "unit": "ns",
+            "range": "± 293.03506364035456"
+          },
+          {
+            "name": "MarkupAsSpectre_Large",
+            "value": 705055.9384765625,
+            "unit": "ns",
+            "range": "± 14184.45853225214"
           }
         ]
       }
