@@ -31,9 +31,6 @@
 > dotnet --list-sdks
 11.0.1xx [/usr/share/dotnet/sdk]
 
-> git --version
-git version 2.98.0
-
 > git clone https://github.com/si618/lolcat.git
 Cloning into 'lolcat'...
 
