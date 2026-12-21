@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797896892912,
+  "lastUpdate": 1797897536896,
   "repoUrl": "https://github.com/si618/lolcat",
   "entries": {
     "Benchmarks": [
@@ -13476,6 +13476,66 @@ window.BENCHMARK_DATA = {
             "value": 705055.9384765625,
             "unit": "ns",
             "range": "± 14184.45853225214"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "sshnug.si+github@gmail.com",
+            "name": "Simon McKenna",
+            "username": "si618"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8e8b43c9d4c46ef74ad6d9581e0bf7bc62b89f48",
+          "message": "Fix the hidden cursor, and tighten packing and CI (#197)\n\nBefore: on Linux and macOS, the terminal cursor stayed hidden after an animation. `dotnet pack` packed the demos too, nothing recorded lolcat's public API, and the publish workflow released straight to nuget.org.\n\nAfter: the cursor comes back when an animation ends. Only `lolcat` packs, a public API change fails the build until it's recorded, and a release waits on nuget.org until you promote it.\n\n**Before the next release:** the publish workflow now runs `dotnet package stage push`, so a package stays private until you promote it on nuget.org. Limit the trusted publishing policy to staging, so the workflow can't publish directly. This path isn't tested, because only a real release exercises it.\n\n**Breaking change:** calling the old `RainbowExtensions.Animate` extension is now an error, `LOLCAT0001`. It has been obsolete since 1.2. Code compiled against it still runs.\n\n- **Cursor:** only Windows can read the cursor's visibility, so other systems now report it as visible. An app that hid the cursor itself on Linux or macOS has to hide it again after an animation.\n- **Packing:** `IsPackable` is off by default and on for `src/Lolcat`, and `Directory.Build.targets` holds the settings that depend on it.\n- **Public API:** `Microsoft.CodeAnalysis.PublicApiAnalyzers` checks the API against `PublicAPI.Shipped.txt`, which lists the same API as 1.2.2. It covers the gap until 2.0 becomes the package validation baseline.\n- **Analyzers:** `Microsoft.CodeAnalysis.BannedApiAnalyzers` rejects invariant-culture comparisons, and `.editorconfig` asks for sealed public classes and catches up with the awesome-humans template.\n- **CI:** the format check runs in its own job, and `nuget.config` makes `dotnet package add` and `update` skip versions published in the last 72 hours.",
+          "timestamp": "2026-12-21T23:55:50Z",
+          "tree_id": "c5c5a764452ca56ffaedc752f294b039deaca59d",
+          "url": "https://github.com/si618/lolcat/commit/8e8b43c9d4c46ef74ad6d9581e0bf7bc62b89f48"
+        },
+        "date": 1797897536513,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "MarkupAsAnsi_Small",
+            "value": 8894.716791788736,
+            "unit": "ns",
+            "range": "± 111.52276207343532"
+          },
+          {
+            "name": "MarkupAsAnsi_Medium",
+            "value": 73836.80868326823,
+            "unit": "ns",
+            "range": "± 485.0159454081753"
+          },
+          {
+            "name": "MarkupAsAnsi_Large",
+            "value": 1024805.0049252717,
+            "unit": "ns",
+            "range": "± 25911.293544929285"
+          },
+          {
+            "name": "MarkupAsSpectre_Small",
+            "value": 9603.496721394857,
+            "unit": "ns",
+            "range": "± 177.7661731633929"
+          },
+          {
+            "name": "MarkupAsSpectre_Medium",
+            "value": 79085.57861328125,
+            "unit": "ns",
+            "range": "± 186.65064838716597"
+          },
+          {
+            "name": "MarkupAsSpectre_Large",
+            "value": 1084286.4597167969,
+            "unit": "ns",
+            "range": "± 28196.433733799393"
           }
         ]
       }
