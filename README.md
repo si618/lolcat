@@ -25,7 +25,7 @@
 
 ## 🏗 Build️
 
-`global.json` asks for the .NET 11 SDK, `11.0.101` or later.
+`global.json` asks for the .NET 11 SDK, `11.0.100` or later.
 
 ```bash
 > dotnet --list-sdks
