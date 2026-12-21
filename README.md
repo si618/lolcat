@@ -23,6 +23,8 @@
 > dotnet add package lolcat
 ```
 
+Version 2 needs .NET 11. On .NET 10, use version 1.2.2.
+
 ## 🏗 Build️
 
 `global.json` asks for the .NET 11 SDK, `11.0.100` or later.

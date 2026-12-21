@@ -36,7 +36,8 @@
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <EnablePackageValidation>true</EnablePackageValidation>
     <!-- Fails pack on a breaking change to the public API since the last version on nuget.org.
-         Move it forward after each release. -->
+         Move it forward after each release. Until it's a net11.0 release,
+         CompatibilitySuppressions.xml turns the API comparison off. -->
     <PackageValidationBaselineVersion>1.2.2</PackageValidationBaselineVersion>
   </PropertyGroup>
 

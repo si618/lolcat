@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- https://learn.microsoft.com/dotnet/fundamentals/package-validation/diagnostic-ids -->
-<!-- Moving to net11.0 drops net10.0 on purpose. Remove this once the validation baseline is a net11.0 release. -->
+<!-- Moving to net11.0 drops net10.0 on purpose. While this is here, pack compares no public API, because the
+     baseline has no net11.0 assembly to compare with. Once 2.0 is on nuget.org, delete this file and move the
+     baseline to it in the same commit. -->
 <Suppressions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Suppression>
     <DiagnosticId>PKV006</DiagnosticId>
