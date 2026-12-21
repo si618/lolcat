@@ -51,7 +51,7 @@ Tests run on xUnit v3 and Microsoft.Testing.Platform.
 [Benchmark charts](https://si618.github.io/lolcat/dev/bench)
 
 ```bash
-> dotnet run --project ./tests/Lolcat.Benchmarks -c release -f net10.0
+> dotnet run --project ./tests/Lolcat.Benchmarks -c release
 ```
 
 ## 🚀 Publish
@@ -63,6 +63,6 @@ Run the [publish](https://github.com/si618/lolcat/actions/workflows/publish.yml)
 Code for [static](https://github.com/si618/lolcat/blob/main/src/Lolcat.Demo/Program.cs) and [animated](https://github.com/si618/lolcat/blob/main/src/Lolcat.Demo.Animated/Program.cs) demos
 
 ```bash
-> dotnet run --project ./src/Lolcat.Demo -f net10.0
-> dotnet run --project ./src/Lolcat.Demo.Animated -f net10.0
+> dotnet run --project ./src/Lolcat.Demo
+> dotnet run --project ./src/Lolcat.Demo.Animated
 ```
