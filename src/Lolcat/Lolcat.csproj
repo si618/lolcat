@@ -35,8 +35,9 @@
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <EnablePackageValidation>true</EnablePackageValidation>
-    <!-- Fails pack on a breaking change to the public API since this release. -->
-    <PackageValidationBaselineVersion>1.1.134</PackageValidationBaselineVersion>
+    <!-- Fails pack on a breaking change to the public API since the last version on nuget.org.
+         Move it forward after each release. -->
+    <PackageValidationBaselineVersion>1.2.2</PackageValidationBaselineVersion>
   </PropertyGroup>
 
   <ItemGroup>
