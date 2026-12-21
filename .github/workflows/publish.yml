@@ -52,9 +52,11 @@ jobs:
         with:
           user: si-fi
 
-      # Pushes each .nupkg and the matching .snupkg beside it
-      - name: 🚀 Publish
+      # Stages the .nupkg and the matching .snupkg beside it. Nothing is public until a maintainer
+      # promotes the release on nuget.org. The path is unquoted because the shell has to expand it:
+      # unlike `dotnet nuget push`, this command takes no wildcard.
+      - name: 🚀 Stage
         run: >-
-          dotnet nuget push "artifacts/package/release/*.nupkg"
+          dotnet package stage push artifacts/package/release/*.nupkg
           --api-key "${{ steps.login.outputs.NUGET_API_KEY }}"
           --source https://api.nuget.org/v3/index.json
