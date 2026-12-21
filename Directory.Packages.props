@@ -25,7 +25,8 @@
   </ItemGroup>
 
   <ItemGroup Label="Benchmarks">
-    <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
+    <!-- A preview, because 0.15.8 can't run on .NET 11. Move to 0.16.0 when it ships. -->
+    <PackageVersion Include="BenchmarkDotNet" Version="0.16.0-preview.2" />
   </ItemGroup>
 
 </Project>

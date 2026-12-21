@@ -10,6 +10,6 @@ public sealed class BenchmarkConfig : ManualConfig
 
         AddExporter(new JsonExporter());
 
-        AddJob(Job.Default.WithRuntime(CoreRuntime.Core10_0));
+        AddJob(Job.Default.WithRuntime(CoreRuntime.Core11_0));
     }
 }
