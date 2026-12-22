@@ -7,6 +7,7 @@ This file adds review-only guidance to [AGENTS.md](AGENTS.md), which holds every
 Reserve Important for these. Everything else is a Nit at most.
 
 - **A correctness bug** in the library, a demo, a benchmark, or a workflow. Give the input or state that fails, and what happens.
+- **A security problem:** a committed secret, a vulnerability, or a workflow that expands untrusted text, such as a pull request title, inside a script.
 - **An undeclared breaking change:** a public signature or behaviour that changes without a new major version, or without a commit or pull request title that marks the break.
 - **A console left broken:** an animation that can exit, throw, or be cancelled without restoring the cursor.
 - **A workflow hazard:** an action not pinned to a commit SHA, a permission wider than the job needs, or a change that breaks the trusted publishing `publish.yml` describes.
@@ -26,7 +27,7 @@ Report at most five, counting `consider` and `note` together. Don't count a `sho
 - Anything the build or CI already fails on, such as formatting, analyzer warnings, or a missing `PublicAPI` entry.
 - Style in the generated `Resources.Designer.cs` files.
 - A problem the change didn't introduce or make worse.
-- The version numbers in a Renovate pull request, unless one breaks something.
+- The title or commit messages of a Renovate pull request, which `.github/renovate.json` controls, or its version numbers, unless one breaks something.
 
 ## Evidence
 
