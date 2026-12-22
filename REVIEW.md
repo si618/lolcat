@@ -14,7 +14,7 @@ Reserve Important for these. Everything else is a Nit at most.
 - **A test that can't fail,** because its assertion holds whatever the code does.
 - **An unexplained departure** that the change adds, from a rule in AGENTS.md or an opinion it points to. Cite the rule.
 
-## Severity in a Heelr review
+## Severity
 
 Use `must` for an Important finding, `should` for a comment or document the change makes wrong, `consider` for a Nit, and `note` for something the engineer needs to know but nobody changes here.
 
