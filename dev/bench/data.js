@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797897536896,
+  "lastUpdate": 1797899966852,
   "repoUrl": "https://github.com/si618/lolcat",
   "entries": {
     "Benchmarks": [
@@ -13536,6 +13536,66 @@ window.BENCHMARK_DATA = {
             "value": 1084286.4597167969,
             "unit": "ns",
             "range": "± 28196.433733799393"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "sshnug.si+github@gmail.com",
+            "name": "Simon McKenna",
+            "username": "si618"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "348d1ffa79dc4890c7eb408b8c58a1cc633b5cbc",
+          "message": "docs: add AGENTS.md and REVIEW.md (#199)\n\nGives agents and reviewers short instructions for this repository.\n\n- **`AGENTS.md`:** the layout, the commands CI runs, and the rules that\nwould trip an agent up. It adds three conventions: Conventional Commits\n1.0.0, the awesome-humans .NET opinions with the `simon-mckenna` house\nprofile, and short, plain prose.\n- **`REVIEW.md`:** what counts as Important, a cap on nits, and what not\nto report. It defers to `AGENTS.md` for everything else.\n- **`.github/renovate.json`:** extends `:semanticCommits`, so Renovate's\ntitles follow the new commit rule.\n\n## Checks\n\n- Restore, build, test, format, and pack passed locally with the\ncommands in `AGENTS.md`. Later commits changed only the two documents\nand the Renovate config.\n- In a scratch clone, an unlisted public symbol, a `Version` on a\n`PackageReference`, and a shallow clone each failed as `AGENTS.md` says.\n- `renovate-config-validator --strict` passes. Renovate's new titles\naren't confirmed until it opens its next pull request.",
+          "timestamp": "2026-12-22T11:05:25+10:30",
+          "tree_id": "4a641600abe3bdefc3f324e56e88e604a1d5cdb4",
+          "url": "https://github.com/si618/lolcat/commit/348d1ffa79dc4890c7eb408b8c58a1cc633b5cbc"
+        },
+        "date": 1797899966510,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "MarkupAsAnsi_Small",
+            "value": 7474.087017822266,
+            "unit": "ns",
+            "range": "± 83.7364996471268"
+          },
+          {
+            "name": "MarkupAsAnsi_Medium",
+            "value": 63229.660095214844,
+            "unit": "ns",
+            "range": "± 817.2127720811175"
+          },
+          {
+            "name": "MarkupAsAnsi_Large",
+            "value": 782526.7044344816,
+            "unit": "ns",
+            "range": "± 29120.045034105424"
+          },
+          {
+            "name": "MarkupAsSpectre_Small",
+            "value": 7994.40268598284,
+            "unit": "ns",
+            "range": "± 73.60300532457035"
+          },
+          {
+            "name": "MarkupAsSpectre_Medium",
+            "value": 67880.44040527343,
+            "unit": "ns",
+            "range": "± 749.0320580592607"
+          },
+          {
+            "name": "MarkupAsSpectre_Large",
+            "value": 816123.0140904018,
+            "unit": "ns",
+            "range": "± 29516.996003159264"
           }
         ]
       }
