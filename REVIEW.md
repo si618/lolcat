@@ -20,7 +20,7 @@ Use `must` for an Important finding, `should` for a comment or document the chan
 
 ## Nits
 
-Report at most five, counting `consider` and `note` together. Don't count a `should`: report every one.
+Report at most five, counting `consider` and `note` together. Don't count a `should`: report every one. A writing-style finding is always a Nit.
 
 ## Don't report
 

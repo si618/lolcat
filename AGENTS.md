@@ -1,6 +1,6 @@
 # Agent instructions
 
-lolcat is a .NET library that writes rainbow text to the console, published to nuget.org as `lolcat`. [README.md](README.md) covers installing it, the demos, and publishing.
+lolcat is a .NET library that writes rainbow text to the console, published to nuget.org as `lolcat`. [README.md](README.md) covers installing it, the demos, and publishing. When you review a change, follow [REVIEW.md](REVIEW.md) too.
 
 ## Layout
 
@@ -25,6 +25,7 @@ dotnet pack src/Lolcat --no-build --configuration Release
 
 - **Follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) in commit messages and pull request titles.** A squash merge makes the title the commit subject on `main`.
 - **Follow the [awesome-humans .NET opinions](https://awesome-humans.net/dotnet/), with the [`simon-mckenna` house profile](https://awesome-humans.net/dotnet/llms-simon-mckenna.txt), for code, project structure, and tooling.** Read the ones that cover your change, from the site or [their repository](https://github.com/awesome-humans/dotnet). If existing code departs from one, report it, and change it only when your task covers it.
+- **Keep prose short and plain,** in documents, comments, commit messages, and pull requests. Lead with what matters, use active voice, and cut anything that doesn't add a fact.
 
 ## Rules for this repository
 
