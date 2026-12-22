@@ -24,7 +24,7 @@ dotnet pack src/Lolcat --no-build --configuration Release
 ## Conventions
 
 - **Follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) in commit messages and pull request titles.** A squash merge makes the title the commit subject on `main`.
-- **Follow the [awesome-humans .NET opinions](https://awesome-humans.net/dotnet/) for code, project structure, and tooling.** Read the ones that cover your change, from the site or [their repository](https://github.com/awesome-humans/dotnet). If existing code departs from one, report it, and change it only when your task covers it.
+- **Follow the [awesome-humans .NET opinions](https://awesome-humans.net/dotnet/), with the [`simon-mckenna` house profile](https://awesome-humans.net/dotnet/llms-simon-mckenna.txt), for code, project structure, and tooling.** Read the ones that cover your change, from the site or [their repository](https://github.com/awesome-humans/dotnet). If existing code departs from one, report it, and change it only when your task covers it.
 
 ## Rules for this repository
 

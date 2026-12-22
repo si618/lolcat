@@ -27,7 +27,7 @@ Report at most five, counting `consider` and `note` together. Don't count a `sho
 - Anything the build or CI already fails on, such as formatting, analyzer warnings, or a missing `PublicAPI` entry.
 - Style in the generated `Resources.Designer.cs` files.
 - A problem the change didn't introduce or make worse.
-- The title or commit messages of a Renovate pull request, which `.github/renovate.json` controls, or its version numbers, unless one breaks something.
+- The version numbers in a Renovate pull request, unless one breaks something.
 
 ## Evidence
 
