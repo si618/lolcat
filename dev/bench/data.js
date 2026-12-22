@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797899966852,
+  "lastUpdate": 1797906683002,
   "repoUrl": "https://github.com/si618/lolcat",
   "entries": {
     "Benchmarks": [
@@ -13596,6 +13596,66 @@ window.BENCHMARK_DATA = {
             "value": 816123.0140904018,
             "unit": "ns",
             "range": "± 29516.996003159264"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "sshnug.si+github@gmail.com",
+            "name": "Simon McKenna",
+            "username": "si618"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c745a5d34c2e40ff558d1d42aebe77279c6b90ab",
+          "message": "build: compare the public API with 2.0.3 on pack (#200)\n\n`dotnet pack` compares lolcat's public API with the last release again.\n2.0.3 is on nuget.org and has a `net11.0` assembly to compare with, so\nthe baseline moves to it and the suppression that turned the comparison\noff is deleted.\n\n`PublicAPI.Unshipped.txt` had no entries to move.\n\n## Checks\n\n- Restore, build, test, format, and pack pass locally with no\nsuppression file.\n- In a scratch clone, making `Rainbow.MarkupLine` internal and removing\nit from `PublicAPI.Shipped.txt` still built, then failed pack with\n`CP0002` against 2.0.3.\n\nCloses #198",
+          "timestamp": "2026-12-22T12:58:23+10:30",
+          "tree_id": "ee447c294c3a23fc9fe65c6db082f67f69672d1f",
+          "url": "https://github.com/si618/lolcat/commit/c745a5d34c2e40ff558d1d42aebe77279c6b90ab"
+        },
+        "date": 1797906682734,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "MarkupAsAnsi_Small",
+            "value": 7408.254289245606,
+            "unit": "ns",
+            "range": "± 80.96936858097925"
+          },
+          {
+            "name": "MarkupAsAnsi_Medium",
+            "value": 64889.07635498047,
+            "unit": "ns",
+            "range": "± 342.1351015816989"
+          },
+          {
+            "name": "MarkupAsAnsi_Large",
+            "value": 841446.6458984375,
+            "unit": "ns",
+            "range": "± 14076.234857328913"
+          },
+          {
+            "name": "MarkupAsSpectre_Small",
+            "value": 8212.024380493163,
+            "unit": "ns",
+            "range": "± 100.28199776456086"
+          },
+          {
+            "name": "MarkupAsSpectre_Medium",
+            "value": 73139.34729003906,
+            "unit": "ns",
+            "range": "± 1120.2959649417428"
+          },
+          {
+            "name": "MarkupAsSpectre_Large",
+            "value": 950819.6315789474,
+            "unit": "ns",
+            "range": "± 20495.096950595707"
           }
         ]
       }
