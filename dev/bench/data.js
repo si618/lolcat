@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797906683002,
+  "lastUpdate": 1798428145752,
   "repoUrl": "https://github.com/si618/lolcat",
   "entries": {
     "Benchmarks": [
@@ -13656,6 +13656,66 @@ window.BENCHMARK_DATA = {
             "value": 950819.6315789474,
             "unit": "ns",
             "range": "± 20495.096950595707"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "sshnug.si+github@gmail.com",
+            "name": "Simon McKenna",
+            "username": "si618"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5ef0c5723bf4aa4da8910b9355d3f76cef13940e",
+          "message": "chore: stop CodeRabbit editing pull request descriptions (#201)\n\n## What changed\n\nCodeRabbit no longer writes its summary into a pull request description.\nA new `.coderabbit.yaml` sets `reviews.high_level_summary` to `false`,\nand its reviews stay as they are. Checked against the schema CodeRabbit\npublishes.\n\n## Why\n\nA squash merge takes the pull request description as the commit body. By\ndefault CodeRabbit adds a \"Summary by CodeRabbit\" section to it, so text\nthe author did not write ends up in the history.",
+          "timestamp": "2026-12-28T13:48:00+10:30",
+          "tree_id": "bedd7ab2eb88e9ec211c811fe87b3597dc8732e8",
+          "url": "https://github.com/si618/lolcat/commit/5ef0c5723bf4aa4da8910b9355d3f76cef13940e"
+        },
+        "date": 1798428145316,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "MarkupAsAnsi_Small",
+            "value": 6539.0451868693035,
+            "unit": "ns",
+            "range": "± 110.14368693716037"
+          },
+          {
+            "name": "MarkupAsAnsi_Medium",
+            "value": 58612.77495117187,
+            "unit": "ns",
+            "range": "± 931.1459963397452"
+          },
+          {
+            "name": "MarkupAsAnsi_Large",
+            "value": 662772.9368665541,
+            "unit": "ns",
+            "range": "± 22037.566431585605"
+          },
+          {
+            "name": "MarkupAsSpectre_Small",
+            "value": 7216.491425577799,
+            "unit": "ns",
+            "range": "± 74.54698254425348"
+          },
+          {
+            "name": "MarkupAsSpectre_Medium",
+            "value": 63065.93596801758,
+            "unit": "ns",
+            "range": "± 1378.9100550379028"
+          },
+          {
+            "name": "MarkupAsSpectre_Large",
+            "value": 730811.6717601103,
+            "unit": "ns",
+            "range": "± 14269.039043517281"
           }
         ]
       }
